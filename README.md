@@ -1,12 +1,13 @@
-# 🌍 LULC Prediction using CA-Markov Model
+🌍 LULC Prediction using CA-Markov Model
+📌 Project Overview
+This project predicts future Land Use Land Cover (LULC) changes for Bengaluru city using a Cellular Automata (CA) - Markov model. It leverages multi-year satellite-derived raster data (2015–2025) to model land transitions and forecast future maps.
 
-## 📌 Project Overview
-This project predicts future Land Use Land Cover (LULC) changes using a Cellular Automata (CA) - Markov model. It uses multi-year satellite-derived raster data (2015–2025) to model land transitions and forecast future maps for 2035 and 2045.
+📍 Study Area: Bengaluru, Karnataka
+📅 Predictions:
+After 10 years → 2035
+After 20 years → 2045
 
----
-
-## 🧭 Workflow
-
+🧭 Workflow
 QGIS (Data Preprocessing)
 → Python (Load Rasters)
 → Transition Matrix Computation
@@ -15,84 +16,60 @@ QGIS (Data Preprocessing)
 → Prediction (2035 & 2045)
 → Visualization & Analysis
 
----
+📂 Project Structure
+LULC-CA-Markov-Prediction/
+│
+├── data/                # Input raster files (2015, 2020, 2025)
+├── output/              # Predicted rasters (2035, 2045)
+├── scripts/             # Core implementation
+│   ├── load_data.py
+│   ├── transition_matrix.py
+│   ├── markov_model.py
+│   ├── cellular_automata.py
+│   └── predict.py
+│
+├── requirements.txt
+└── README.md
 
-## 📂 Project Structure
-# 🌍 LULC Prediction using CA-Markov Model
 
-## 📌 Project Overview
-This project predicts future Land Use Land Cover (LULC) changes using a Cellular Automata (CA) - Markov model. It uses multi-year satellite-derived raster data (2015–2025) to model land transitions and forecast future maps for 2035 and 2045.
+🧪 Classes Used
+Value	Class
+0	Built-up - Red
+1	Agriculture - Yellow
+2	Water - Blue 
+3	Vegetation - Green
+4	Barren  - Brown
 
----
 
-## 🧭 Workflow
+🚀 How to Run
+1. Install dependencies
+pip install -r requirements.txt
 
-QGIS (Data Preprocessing)
-→ Python (Load Rasters)
-→ Transition Matrix Computation
-→ Markov Model
-→ Cellular Automata
-→ Prediction (2035 & 2045)
-→ Visualization & Analysis
-
----
-
-## 📂 Project Structure
-
----
-
-## 🧪 Classes Used
-
-| Value | Class        |
-|------|-------------|
-| 0    | Built-up     |
-| 1    | Agriculture  |
-| 2    | Water        |
-| 3    | Vegetation   |
-| 4    | Barren       |
-
----
-
-## 🚀 How to Run
-
-### 1. Install dependencies
-pip install requirements.txt
-
-### 2. Run prediction
+3. Run prediction
 python scripts/predict.py
 
 
----
+📊 Outputs
+predicted_2035.tif → 10-year forecast
+predicted_2045.tif → 20-year forecast
+Transition Matrix Visualization
 
-## 📊 Outputs
+🔥 Features
+✔ Multi-year transition modeling (2015–2025)
+✔ CA-Markov-based prediction
+✔ Spatial smoothing using Cellular Automata
+✔ Geo-spatial visualization of land transitions
+✔ City-level analysis (Bengaluru)
 
-- predicted_2035.tif  
-- predicted_2045.tif  
-- Transition Matrix Visualization  
+📈 Future Improvements
+Accuracy assessment using Kappa coefficient
+Advanced CA neighborhood rules
+Integration with deep learning models
+Web-based visualization dashboard
 
----
 
-## 🔥 Features
-
-✔ Multi-year transition modeling (2015–2025)  
-✔ CA-Markov prediction  
-✔ Spatial smoothing (Cellular Automata)  
-✔ Visualization of transitions  
-
----
-
-## 📈 Future Improvements
-
-- Accuracy assessment (Kappa)  
-- Advanced CA neighborhood rules  
-- Integration with deep learning  
-
----
-
-## 👩‍💻😎 Author
-Aishwarya B C  
-Data Science Engineering Student  
+👩‍💻 Author
+Aishwarya B C
+Data Science Engineering Student
 Dayanand Sagar College of Engineering
-Bengaluru , Karnataka
-
----
+Bengaluru, Karnataka
